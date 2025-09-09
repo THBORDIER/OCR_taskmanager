@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <!-- ========================================
+         EN-TÊTE DE LA PAGE - MÉTADONNÉES
+    ======================================== -->
+    
+    <!-- Encodage des caractères (pour les accents français) -->
+    <meta charset="UTF-8">
+    
+    <!-- Responsive design - s'adapte aux mobiles -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Titre de la page (apparaît dans l'onglet du navigateur) -->
+    <title>Taskmaster</title>
+    
+    <!-- ========================================
+         LIENS VERS LES FICHIERS CSS ET POLICES
+    ======================================== -->
+    
+    <!-- Notre fichier CSS personnalisé -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Police Google Fonts - Roboto (moderne et lisible) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- ========================================
+         SECTION 1 : EN-TÊTE DE L'APPLICATION
+    ======================================== -->
+    
+    <header>
+        <!-- Logo de l'application -->
+        <div class="logo">
+            <!-- Logo PNG de l'application -->
+            <img src="Logo.png" alt="Logo Taskmaster" class="logo-image">
+        </div>
+        
+        <!-- Menu de navigation -->
+        <nav>
+            <!-- Lien vers le profil utilisateur -->
+            <a href="#">Mon profil</a>
+            <!-- Lien pour se déconnecter -->
+            <a href="#">Se déconnecter</a>
+        </nav>
+    </header>
+
+    <!-- ========================================
+         SECTION 2 : BANDEAU HÉROÏQUE
+    ======================================== -->
+    
+    <section class="hero">
+        <!-- Titre principal de l'application -->
+        <h2>Prenez le contrôle de votre quotidien</h2>
+        <!-- Description de l'application -->
+        <p>Organisez, priorisez et suivez vos tâches avec efficacité. Restez concentré sur l'essentiel.</p>
+    </section>
+
+    <!-- ========================================
+         SECTION 3 : FORMULAIRE D'AJOUT DE TÂCHES
+    ======================================== -->
+    
+    <section class="task-form">
+        <!-- Label du champ de saisie -->
+        <label for="new-task">Ajouter une tâche</label>
+        
+        <!-- Groupe contenant le champ et le bouton -->
+        <div class="form-group">
+            <!-- Champ de saisie pour la nouvelle tâche -->
+            <input type="text" id="new-task" placeholder="Qu'avez-vous besoin de faire ?">
+            <!-- Bouton pour ajouter la tâche -->
+            <button>Ajouter</button>
+        </div>
+    </section>
+
+    <!-- ========================================
+         SECTION 4 : LISTE DES TÂCHES
+    ======================================== -->
+    
+    <section class="task-list">
+        <!-- Titre de la section -->
+        <h3>Mes tâches</h3>
+        
+        <!-- Liste des tâches (ul = unordered list) -->
+        <ul id="task-list">
+            <!-- ========================================
+                 TÂCHE 1 : Intégrer la Home-Page
+            ======================================== -->
+            <li class="task-item done">
+                <!-- Case à cocher (déjà cochée) -->
+                <input type="checkbox" class="task-checkbox" checked>
+                <!-- Texte de la tâche -->
+                <span class="task-text">Intégrer la Home-Page</span>
+                <!-- Bouton de suppression -->
+                <button class="delete-btn">×</button>
+            </li>
+            
+            <!-- ========================================
+                 TÂCHE 2 : Créer une maquette
+            ======================================== -->
+            <li class="task-item">
+                <!-- Case à cocher (non cochée) -->
+                <input type="checkbox" class="task-checkbox">
+                <!-- Texte de la tâche -->
+                <span class="task-text">Créer une maquette</span>
+                <!-- Bouton de suppression -->
+                <button class="delete-btn">×</button>
+            </li>
+            
+            <!-- ========================================
+                 TÂCHE 3 : Tester le site
+            ======================================== -->
+            <li class="task-item">
+                <!-- Case à cocher (non cochée) -->
+                <input type="checkbox" class="task-checkbox">
+                <!-- Texte de la tâche -->
+                <span class="task-text">Tester le site</span>
+                <!-- Bouton de suppression -->
+                <button class="delete-btn">×</button>
+            </li>
+            
+            <!-- ========================================
+                 TÂCHE 4 : Réduire les margins
+            ======================================== -->
+            <li class="task-item">
+                <!-- Case à cocher (non cochée) -->
+                <input type="checkbox" class="task-checkbox">
+                <!-- Texte de la tâche -->
+                <span class="task-text">Réduire les margins</span>
+                <!-- Bouton de suppression -->
+                <button class="delete-btn">×</button>
+            </li>
+            
+            <!-- ========================================
+                 TÂCHE 5 : Faire la version mobile
+            ======================================== -->
+            <li class="task-item">
+                <!-- Case à cocher (non cochée) -->
+                <input type="checkbox" class="task-checkbox">
+                <!-- Texte de la tâche -->
+                <span class="task-text">Faire la version mobile</span>
+                <!-- Bouton de suppression -->
+                <button class="delete-btn">×</button>
+            </li>
+            
+            <!-- ========================================
+                 TÂCHE 6 : Corriger le responsive
+            ======================================== -->
+            <li class="task-item">
+                <!-- Case à cocher (non cochée) -->
+                <input type="checkbox" class="task-checkbox">
+                <!-- Texte de la tâche -->
+                <span class="task-text">Corriger le responsive</span>
+                <!-- Bouton de suppression -->
+                <button class="delete-btn">×</button>
+            </li>
+            
+            <!-- ========================================
+                 TÂCHE 7 : Intégrer les animations
+            ======================================== -->
+            <li class="task-item">
+                <!-- Case à cocher (non cochée) -->
+                <input type="checkbox" class="task-checkbox">
+                <!-- Texte de la tâche -->
+                <span class="task-text">Intégrer les animations</span>
+                <!-- Bouton de suppression -->
+                <button class="delete-btn">×</button>
+            </li>
+        </ul>
+    </section>
+
+    <!-- ========================================
+         SECTION 5 : PIED DE PAGE
+    ======================================== -->
+    
+    <footer>
+        <!-- Lien vers la page "À propos" -->
+        <a href="#">À propos</a>
+        <!-- Lien vers les mentions légales -->
+        <a href="#">Mentions légales</a>
+    </footer>
+
+    <!-- ========================================
+         SCRIPT JAVASCRIPT
+    ======================================== -->
+    
+    <!-- Notre fichier JavaScript qui gère toutes les interactions -->
+    <script src="script.js"></script>
+</body>
+</html>
